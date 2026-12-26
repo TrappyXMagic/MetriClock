@@ -1,0 +1,86 @@
+package com.example.data
+
+enum class WidgetVariant(
+  val id: String,
+  val sizeBadge: String,
+  val shortLabel: String,
+  val description: String,
+  val bitmapWidthPx: Int,
+  val bitmapHeightPx: Int,
+  val showRefreshButton: Boolean,
+  val usesFadeRing: Boolean,
+  val usesTikRing: Boolean,
+  val usesTimeFont: Boolean,
+  val usesStandardTime: Boolean,
+) {
+  STANDARD_3X3(
+    id = "standard_3x3",
+    sizeBadge = "3×3",
+    shortLabel = "Full Dial",
+    description = "Round clock with 00–90 markers, metric time, standard time & Toks bar.",
+    bitmapWidthPx = 360,
+    bitmapHeightPx = 360,
+    showRefreshButton = true,
+    usesFadeRing = true,
+    usesTikRing = true,
+    usesTimeFont = true,
+    usesStandardTime = true,
+  ),
+  WIDE_2X4(
+    id = "wide_2x4",
+    sizeBadge = "2×4",
+    shortLabel = "Wide Digital",
+    description = "Metric digital time side-by-side with standard time on the right.",
+    bitmapWidthPx = 560,
+    bitmapHeightPx = 280,
+    showRefreshButton = true,
+    usesFadeRing = false,
+    usesTikRing = false,
+    usesTimeFont = true,
+    usesStandardTime = true,
+  ),
+  COMPACT_2X2(
+    id = "compact_2x2",
+    sizeBadge = "2×2",
+    shortLabel = "Compact Dial",
+    description = "Smaller round clock with tiny standard time above metric time.",
+    bitmapWidthPx = 280,
+    bitmapHeightPx = 280,
+    showRefreshButton = true,
+    usesFadeRing = true,
+    usesTikRing = true,
+    usesTimeFont = true,
+    usesStandardTime = true,
+  ),
+  MINI_1X1(
+    id = "mini_1x1",
+    sizeBadge = "1×1",
+    shortLabel = "Dial Only",
+    description = "Minimal round clock with Fade and Tik rings and no digital time.",
+    bitmapWidthPx = 200,
+    bitmapHeightPx = 200,
+    showRefreshButton = false,
+    usesFadeRing = true,
+    usesTikRing = true,
+    usesTimeFont = false,
+    usesStandardTime = false,
+  ),
+  PILL_1X2(
+    id = "pill_1x2",
+    sizeBadge = "1×2",
+    shortLabel = "Digital Only",
+    description = "Clean horizontal metric digital time with no round clock.",
+    bitmapWidthPx = 400,
+    bitmapHeightPx = 200,
+    showRefreshButton = false,
+    usesFadeRing = false,
+    usesTikRing = false,
+    usesTimeFont = true,
+    usesStandardTime = false,
+  );
+
+  companion object {
+    fun fromId(id: String?): WidgetVariant =
+      entries.firstOrNull { it.id == id } ?: STANDARD_3X3
+  }
+}

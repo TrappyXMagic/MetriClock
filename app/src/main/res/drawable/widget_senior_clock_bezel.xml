@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/apk/res-auto"
+    android:width="400dp"
+    android:height="186dp"
+    android:viewportWidth="400"
+    android:viewportHeight="186">
+
+    <!-- Low-profile bottom rubber stand feet (like the reference desk clock) -->
+    <path
+        android:fillColor="#FF0D0E10"
+        android:pathData="M52,175 L82,175 L80,182 L54,182 Z" />
+    <path
+        android:fillColor="#FF0D0E10"
+        android:pathData="M318,175 L348,175 L346,182 L320,182 Z" />
+
+    <!-- Outer matte-black rounded clock housing with 100% transparent display window -->
+    <path
+        android:fillType="evenOdd"
+        android:pathData="M34,6 L366,6 A28,28 0 0 1 394,34 L394,148 A28,28 0 0 1 366,176 L34,176 A28,28 0 0 1 6,148 L6,34 A28,28 0 0 1 34,6 Z M44,24 L356,24 A14,14 0 0 1 370,38 L370,144 A14,14 0 0 1 356,158 L44,158 A14,14 0 0 1 30,144 L30,38 A14,14 0 0 1 44,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="200"
+                android:endY="176"
+                android:startX="200"
+                android:startY="6"
+                android:type="linear">
+                <item
+                    android:color="#FF282B30"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF181A1E"
+                    android:offset="0.45" />
+                <item
+                    android:color="#FF0E1012"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner chamfered bezel tier framing the display glass -->
+    <path
+        android:fillType="evenOdd"
+        android:pathData="M39,14 L361,14 A21,21 0 0 1 382,35 L382,147 A21,21 0 0 1 361,168 L39,168 A21,21 0 0 1 18,147 L18,35 A21,21 0 0 1 39,14 Z M44,24 L356,24 A14,14 0 0 1 370,38 L370,144 A14,14 0 0 1 356,158 L44,158 A14,14 0 0 1 30,144 L30,38 A14,14 0 0 1 44,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="200"
+                android:endY="168"
+                android:startX="200"
+                android:startY="14"
+                android:type="linear">
+                <item
+                    android:color="#FF121417"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF1F2227"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle top housing edge highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,6.75 L366,6.75 A27.25,27.25 0 0 1 393.25,34 L393.25,148 A27.25,27.25 0 0 1 366,175.25 L34,175.25 A27.25,27.25 0 0 1 6.75,148 L6.75,34 A27.25,27.25 0 0 1 34,6.75 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#44FFFFFF" />
+
+    <!-- Subtle diagonal glass reflection sheen across upper-right of transparent window -->
+    <path
+        android:fillColor="#0EFFFFFF"
+        android:pathData="M148,24 L356,24 A14,14 0 0 1 370,38 L370,144 A14,14 0 0 1 356,158 L286,158 Z" />
+
+    <!-- Tiny classic red corner indicators modeled after the reference clock -->
+    <!-- Top-left mini bell indicator -->
+    <path
+        android:fillColor="#FFFF1A10"
+        android:pathData="M40,32 C38.3,32 37,33.3 37,35 L37,37.2 L35.8,38.4 L44.2,38.4 L43,37.2 L43,35 C43,33.3 41.7,32 40,32 Z M39,39.2 A1,1 0 0 0 41,39.2 Z" />
+
+    <!-- Bottom-left mini 'M' (Metric) indicator -->
+    <path
+        android:fillColor="#FFFF1A10"
+        android:pathData="M37,149 L37,142 L38.5,142 L40.2,145.6 L41.9,142 L43.4,142 L43.4,149 L42.1,149 L42.1,144.4 L40.6,147.4 L39.8,147.4 L38.3,144.4 L38.3,149 Z" />
+
+    <!-- Top-right mini 'Zz' indicator -->
+    <path
+        android:fillColor="#FFFF1A10"
+        android:pathData="M352,32 L357,32 L357,33 L353.6,36.8 L357,36.8 L357,37.8 L352,37.8 L352,36.8 L355.4,33 L352,33 Z M358.2,30 L362,30 L362,30.8 L359.5,33.5 L362,33.5 L362,34.3 L358.2,34.3 L358.2,33.5 L360.7,30.8 L358.2,30.8 Z" />
+</vector>

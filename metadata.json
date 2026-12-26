@@ -1,0 +1,8 @@
+{
+  "name": "Metric Clock",
+  "description": "Tracks metric decimal time in 100 fades, 100 tiks, and 100 toks (shown as FF:TT:K) from the January 1, 2025 Year 1 epoch, with live home screen widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
